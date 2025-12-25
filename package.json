@@ -1,0 +1,14 @@
+
+{
+  "name": "anti-darktube",
+  "version": "1.0.0",
+  "description": "ANTI DarkTube universal media extractor",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "yt-dlp-exec": "^1.5.3"
+  }
+}
